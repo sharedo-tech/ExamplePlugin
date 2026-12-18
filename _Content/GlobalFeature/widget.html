@@ -1,0 +1,12 @@
+<label for="exampleGlobalFeatureMessage">Message:</label>
+<div class="form-group" data-bind="css: { 'has-error has-feedback': validation.message }, attr: { title: validation.message }">
+    <input type="text" id="exampleGlobalFeatureMessage" class="form-control input-sm" data-bind="textInput: model.message" />
+    <span class="fa fa-warning form-control-feedback" data-bind="visible: validation.message"></span>
+</div>
+
+<!-- A password field, so the key is not shown on the screen.
+     'new-password' tells password managers not to fill in a saved password. -->
+<label for="exampleGlobalFeatureApiKey">API key:</label>
+<div class="form-group">
+    <input type="password" id="exampleGlobalFeatureApiKey" class="form-control input-sm" autocomplete="new-password" data-bind="textInput: model.apiKey" />
+</div>

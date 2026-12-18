@@ -65,6 +65,9 @@
     <Compile Include="Samples\OdsExternalSearchProvider\ExampleOdsSearchProviderConfig.cs" />
     <Compile Include="Samples\AddressFinder\AddressFinderSearchProvider.cs" />
     <Compile Include="Samples\AddressFinder\AddressFinderSearchProviderConfig.cs" />
+    <Compile Include="Samples\GlobalFeature\ExampleGlobalFeature.cs" />
+    <Compile Include="Samples\GlobalFeature\ExampleGlobalFeatureConfig.cs" />
+    <Compile Include="Samples\GlobalFeature\ExampleGlobalFeatureModule.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="_Migrations\.gitkeep" />
@@ -83,6 +86,13 @@
     <Content Include="_Content\AddressFinder\addressFinder.widget.json" />
     <Content Include="_Content\AddressFinder\widget.html" />
     <Content Include="_Content\AddressFinder\widget.js" />
+    <Content Include="_Content\GlobalFeature\exampleGlobalFeature.widget.json" />
+    <Content Include="_Content\GlobalFeature\widget.html" />
+    <Content Include="_Content\GlobalFeature\widget.js" />
+    <Content Include="Samples\GlobalFeature\readme.md" />
+    <Content Include="Samples\GlobalFeature\images\FeatureNotConfigured.png" />
+    <Content Include="Samples\GlobalFeature\images\SettingsMessageRequired.png" />
+    <Content Include="Samples\GlobalFeature\images\SettingsComplete.png" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="logo.png">

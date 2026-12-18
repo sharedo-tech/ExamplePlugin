@@ -1,0 +1,12 @@
+{
+  "id": "ExamplePlugin.GlobalFeature",
+  "scripts": [
+    "/_pluginFiles/ExamplePlugin/GlobalFeature/widget.js"
+  ],
+  "styles": [
+  ],
+  "templates": [
+    "/_pluginFiles/ExamplePlugin/GlobalFeature/widget.html"
+  ],
+  "components": []
+}

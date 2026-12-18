@@ -6,6 +6,7 @@ This plugin contains samples of common patterns for extending ShareDo/Operate.
 
 - [Address Finder](./Samples/AddressFinder/)
 - [ODS External Search Provider](./Samples/OdsExternalSearchProvider/)
+- [Global Feature](./Samples/GlobalFeature/)
 
 
 # Running The Plugin
